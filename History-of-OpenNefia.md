@@ -1,5 +1,3 @@
-﻿# History of OpenNefia
-
 Back in the year 2014, I was rather entranced by Elona. As a graphical roguelike with an emphasis on open-ended exploration over punishing difficulty, and released out of Japan while written in an obscure programming language nobody overseas had ever heard of, it stuck out in my mind as a rather unique game.
 
 One thing that bothered me, however, was the game's lack of a modding scene. The lineage of Elona variants is fairly long and complex, each involving a lone developer taking one branch of the code and adding their own custom features in tandem. Looking at the game and the new features being added in each fork, I started wondering: "Why can't I write just a mod for this feature, like with so many other games?"
@@ -26,7 +24,7 @@ My main takeaway from this project was this: Just because the code was functiona
 
 ## Midpoint: LÖVE
 
-The prototype in question was a [pure-Lua remake](https://github.com/Ruin0x11/OpenNefia) of Elona using the [LÖVE](https://love2d.org/) engine, this time created as a solo developer starting in May of 2019. Two of the major issues with the previous engine were the fact that it used the legacy codebase with all of its downsides, and that the scripting layer provided by the C++ engine was not quite as powerful as I wanted it to be. So I figured that if the *entire engine* was written with a single, dynamically modifiable runtime in mind, many more possibilities to mod Elona would surface. 
+The prototype in question would grow into a [pure-Lua remake](https://github.com/Ruin0x11/OpenNefia) of Elona using the [LÖVE](https://love2d.org/) engine, this time created as a solo developer starting in May of 2019. Two of the major issues with the previous engine were the fact that it used the legacy codebase with all of its downsides, and that the scripting layer provided by the C++ engine was not quite as powerful as I wanted it to be. So I figured that if the *entire engine* was written with a single, dynamically modifiable runtime in mind, many more possibilities to mod Elona would surface. 
 
 As it turns out, this was an insane and terrible idea, but for the most part, I was carried away with the exciting possibilities I was working with and just rolled with it for several more years without thinking much about the long-term goals of the project. That aside, I did learn a lot about what a more ideal engine for Elona should look like in the process, so all was not lost.
 
